@@ -1,0 +1,21 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+nbproject/private/
+
+# Build / temp
+build/
+dist/
+target/
+
+# Node
+node_modules/
+
+# Logs / temporales
+*.log
+~$*
+*.tmp

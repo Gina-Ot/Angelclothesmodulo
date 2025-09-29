@@ -1,0 +1,9 @@
+/* Estilos básicos */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+header h1 {
+  font-size: 2rem;
+  color: #333;
+}
